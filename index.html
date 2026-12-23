@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Atlas, AI product concept by Ashutosh Sharma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400..700&family=Instrument+Serif:ital@0;1&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>:root{--pc:#17B57C;--bg:#D7F5E8;--bg2:#BEEFDA;--pci:#FFFFFF}</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top"><span>Ashutosh Sharma · AI Product &amp; Brand Design</span><span>Concept 05 / 05</span></div>
+  <section class="hero" aria-labelledby="name">
+    <div>
+      <div class="tags"><span class="tag dark">Concept project</span><span class="tag">$32K · 8 weeks</span></div>
+      <h1 id="name">Atlas</h1>
+      <p class="sector">Conversational data agent · Analytics</p>
+      <p class="pitch">Ask anything about your business. Atlas writes the query, draws the chart and proves the number.</p>
+      <div class="kpis"><div class="kpi"><strong>80%</strong><span>questions answered without an analyst (target)</span></div><div class="kpi"><strong>&lt;5%</strong><span>wrong answers on eval set (target)</span></div></div>
+    </div>
+    <div class="visual" aria-label="Atlas 3D object and interface preview">
+      <canvas id="stage" aria-hidden="true"></canvas>
+      <span class="hint">Live 3D · drag to rotate</span>
+      <div class="ui"><div class="ui-h"><span>“Why did churn rise in March?”</span><small>VERIFIED</small></div><div class="row"><span class="dot "></span><span>Churn 4.1% → 5.3% (+1.2 pts) <span class=cite>[metrics.churn]</span></span><span class="conf">0.97</span></div><div class="row"><span class="dot w"></span><span>Assumed: excludes trial accounts <span class=cite>[Edit]</span></span><span class="conf mid">0.79</span></div><div class="row"><span class="dot "></span><span>62% of churn from Starter plan <span class=cite>[SQL ↗]</span></span><span class="conf">0.92</span></div><div class="acts"><span>Pin to dashboard</span><span>Show query</span><span>Ask analyst</span></div></div>
+    </div>
+  </section>
+  <h2>What the engagement <em>ships</em></h2>
+  <ul class="layers"><li><b>Figma</b><span>IA for Ask, Dashboards, Metrics layer, Sources, Admin. Desktop and mobile, question-to-pin prototype.</span></li><li><b>AI UX</b><span>Show-the-query transparency, citations to metric definitions, assumptions panel, analyst-verified badge.</span></li><li><b>Full stack</b><span>Next.js, Postgres and Snowflake connectors, OAuth, states: thinking, partial result, ambiguous, no access.</span></li><li><b>WCAG</b><span>Every chart ships with a data table and a text summary, keyboard chart exploration.</span></li><li><b>3D</b><span>A topographic data globe that reshapes with each answer.</span></li></ul>
+  <h2>Full <em>brief</em></h2>
+  <div class="brief"><p><strong>Pitch:</strong> Ask anything about your business; Atlas writes the query, shows the chart, and proves the number.</p>
+<ul>
+<li><strong>Users:</strong> Founders, PMs, RevOps, analysts.</li>
+<li><strong>AI UX:</strong> natural language → SQL with <strong>&quot;show the query&quot;</strong> transparency, <strong>citations to tables/metrics definitions</strong>, confidence + &quot;assumptions I made&quot; panel, one-click <strong>edit assumption</strong>, pin to dashboard, analyst verification badge.</li>
+<li><strong>Figma:</strong> IA (Ask, Dashboards, Metrics layer, Sources, Admin), desktop + mobile, prototype of question → answer → verify → pin.</li>
+<li><strong>Build:</strong> Next.js, Postgres/Snowflake connectors, OAuth, states: thinking, query running, partial result, ambiguous question, no data, permission denied.</li>
+<li><strong>A11y:</strong> every chart has a data table + text summary; keyboard chart exploration.</li>
+<li><strong>3D scene:</strong> a floating terrain/topographic data globe that reshapes with each answer.</li>
+<li><strong>Target KPIs:</strong> 80% of questions answered without an analyst, &lt;5% wrong-answer rate on eval set.</li>
+<li><strong>Engagement value:</strong> $32K · 8 weeks.</li>
+</ul></div>
+  <p class="note">This is a self-initiated concept project. Figures are target metrics with an evaluation plan, not client results.</p>
+</main>
+<script type="application/json" id="project-data">{"id": "atlas", "color": "#17B57C"}</script>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.min.js" } }</script>
+<script type="module" src="viewer.js"></script>
+</body>
+</html>
